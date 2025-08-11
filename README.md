@@ -1,0 +1,2 @@
+# AI15_HandwrittenWithNN
+EXPERIMENT WITH THE MODEL
